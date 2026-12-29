@@ -1,0 +1,111 @@
+Index
+ · HTML
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pheonix Hack | Student AI Hackathon, January 23, 2027</title>
+<meta name="description" content="Pheonix Hack is a student hackathon by AI Compete. Build an AI-integrated startup, pitch it in Phoenix Tank and compete for People's Choice on January 23, 2027.">
+<meta property="og:title" content="Pheonix Hack"><meta property="og:description" content="Build it. Pitch it. Defend it. January 23, 2027.">
+<link rel="icon" href="assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="polish.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><img src="assets/phoenix-logo.png" alt="Pheonix Hack logo"></a>
+  <button id="menu" aria-expanded="false" aria-controls="tabs">Menu</button>
+  <nav id="tabs">
+    <a href="#home">Home</a><a href="#info">General Information</a><a href="#schedule">Schedule</a><a href="#competition">The Competition</a><a href="#rubric">Rubric</a><a class="cta" href="#register">Register</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero dark">
+  <h1><span>Pheonix</span><span>Hack</span></h1>
+  <img class="mark" src="assets/phoenix-art.svg" alt="">
+  <div class="intro">
+    <p class="tag">Build an AI-integrated solution. Pitch it. Defend it.</p>
+    <p class="label">January 23, 2027 at FCS Innovation Academy. Presented by AI Compete</p>
+    <p><a class="btn" href="#register">Register your team</a> <a class="link" href="#competition">Explore the timeline</a></p>
+  </div>
+  <div class="count" id="count" aria-label="Time until the competition">
+    <p><b data-u="d">0</b>days</p><p><b data-u="h">0</b>hours</p><p><b data-u="m">0</b>minutes</p><p><b data-u="s">0</b>seconds</p>
+  </div>
+</section>
+ 
+<section id="info" class="pad cream">
+  <h2>General information</h2>
+  <p class="lead">Pheonix Hack is a student hackathon run by AI Compete. Teams build AI-integrated startups, pitch them and defend them.</p>
+  <details><summary>Who can participate?</summary><p>Any student in grades 9–12.</p></details>
+  <details><summary>What are the team requirements?</summary><p>Teams have up to 4 members. You can go solo if you wish, but we don’t recommend it.</p></details>
+  <details><summary>What are the competition rules?</summary><p>All of this can be found in the <a href="#rubric">rubric</a>.</p></details>
+  <details><summary>What should we prepare?</summary><p>A low-fidelity prototype of an AI-integrated solution that responds to the prompt.</p></details>
+  <details><summary>Are there prizes?</summary><p>The top 3 teams receive awards.</p></details>
+  <p style="margin-top:2rem">If you have any other questions, contact <a href="mailto:ai.compete.club@gmail.com">ai.compete.club@gmail.com</a>.</p>
+</section>
+ 
+<section id="schedule" class="pad dark">
+  <h2>Schedule</h2><p>Saturday, January 23, 2027 at FCS Innovation Academy<br><a href="https://www.google.com/maps/search/?api=1&query=125+Milton+Ave+Alpharetta+GA+30009">125 Milton Ave, Alpharetta, GA 30009</a></p>
+  <ol id="day" class="day"></ol>
+</section>
+ 
+<section id="competition">
+  <div class="head cream"><p>Pheonix Hack is a competition run by high schoolers, for high schoolers. The hackathon is on January 23, 2027, and the prompt is revealed by email. Scroll to follow a team’s journey.</p></div>
+  <ol class="rail" aria-label="Stages">
+    <li><a href="#s1">Prompt</a></li><li><a href="#s2">Build</a></li><li><a href="#s3">Phoenix Tank</a></li><li><a href="#s4">Showdown</a></li><li><a href="#s5">People’s Choice</a></li>
+  </ol>
+  <article id="s1" class="stage cream split">
+    <div class="date"><b>16</b><span>January 2027</span></div>
+    <div><h3>The Prompt</h3><p class="lead">One week before competition day, every team receives the challenge by email.</p><p>The prompt sets your theme. Whatever solution or idea you create must connect to it, with AI built into how it works.</p></div>
+  </article>
+  <article id="s2" class="stage blue split">
+    <div><h3>Build your solution</h3><p class="lead">Seven days to turn a prompt into a startup.</p></div>
+    <ol class="steps"><li>Interpret the prompt</li><li>Find a problem worth solving</li><li>Develop an AI-integrated solution</li><li>Build a low-fidelity prototype</li><li>Prepare your startup pitch</li><li>Record a 1–2 minute pitch video before competition day</li></ol>
+  </article>
+  <article id="s3" class="stage tank dark">
+    <!-- ARTWORK SLOT: put your phoenix vs. shark image, video or animation inside #tank-art -->
+    <div id="tank-art" aria-hidden="true"></div>
+    <div class="curtain" aria-hidden="true"></div>
+    <h3><span>Phoenix</span><span>Tank</span></h3>
+    <p class="lead">Pitch your idea like in Shark Tank.</p>
+    <ul class="asks"><li>What problem are you solving?</li><li>What does your product do?</li><li>How is AI integrated?</li><li>Why does it matter?</li></ul>
+  </article>
+  <article id="s4" class="stage showdown">
+    <h3>The Showdown</h3>
+    <p class="explain">Your team will debate another team, explaining why your idea fits the prompt better, or why it is the better idea overall.</p>
+    <div class="versus"><div class="side red"><h4>Challenge</h4><p>Where are the weaknesses in competing solutions?</p><p>Why is your approach more effective?</p></div>
+    <span class="vs" aria-hidden="true">vs</span>
+    <div class="side blue"><h4>Defend</h4><p>Which problems does your solution address?</p><p>What makes your startup stand out?</p></div>
+    </div>
+  </article>
+  <article id="s5" class="stage choice cream">
+    <h3>People’s Choice</h3>
+    <p class="lead">The top 10 pitch videos take the screen. The audience picks its favorite.</p>
+  </article>
+</section>
+ 
+<section id="rubric" class="pad dark">
+  <h2>Rubric</h2><p>100 points across nine criteria.</p>
+  <div class="crit"><h3>1. Alignment with the Prompt <small>15 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>13–15 points</em><p>The solution directly and comprehensively addresses the prompt. The team demonstrates an excellent understanding of the problem and develops a solution that closely aligns with the intended objective.</p></div><div><b>Proficient</b><em>10–12 points</em><p>The solution addresses the prompt and demonstrates a good understanding of the problem. Most aspects of the proposed solution are relevant.</p></div><div><b>Limited</b><em>6–9 points</em><p>The solution partially addresses the prompt but misses important aspects of the problem. The connection between the solution and prompt is somewhat unclear.</p></div><div><b>Unsatisfactory</b><em>0–5 points</em><p>The solution shows little connection to the prompt. The team demonstrates limited understanding of the problem being addressed.</p></div></div></div>
+  <div class="crit"><h3>2. Feasibility &amp; Real-World Implementation <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The solution could realistically be implemented. The team demonstrates strong consideration of resources, technology, costs, limitations, and potential challenges.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The solution is generally realistic and implementable. The team considers most important requirements but overlooks some potential challenges.</p></div><div><b>Limited</b><em>4–6 points</em><p>The solution has some realistic elements but lacks consideration of important implementation challenges or required resources.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The solution is largely unrealistic or impractical. Little consideration is given to how it could be implemented in real life.</p></div></div></div>
+  <div class="crit"><h3>3. Product Design &amp; Thoughtfulness <small>15 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>13–15 points</em><p>The low-fidelity prototype is exceptionally well thought out. Features, layout, and user interactions are clearly planned. The prototype effectively communicates how the proposed solution would work in practice.</p></div><div><b>Proficient</b><em>10–12 points</em><p>The prototype communicates the main features and intended user experience. Most design decisions are purposeful, although some details could be further developed.</p></div><div><b>Limited</b><em>6–9 points</em><p>The prototype demonstrates the general idea but lacks important details, organization, or clearly defined features. Some design choices appear underdeveloped.</p></div><div><b>Unsatisfactory</b><em>0–5 points</em><p>The prototype is incomplete, confusing, or poorly thought out. It does not adequately communicate how the proposed solution would work.</p></div></div></div>
+  <div class="crit"><h3>4. Pitch Video &amp; Persuasiveness <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The video is highly convincing and engaging. It establishes why the problem matters, communicates the solution's value, and leaves the audience understanding why the idea deserves attention.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The video clearly explains the problem and solution. It communicates why the idea is useful but could be more persuasive or engaging.</p></div><div><b>Limited</b><em>4–6 points</em><p>The video explains the basic idea but does little to convince the audience why the solution matters. Important details or arguments are missing.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The video is unclear, unconvincing, or incomplete. The audience is left with little understanding of the problem or the solution's importance.</p></div></div></div>
+  <div class="crit"><h3>5. Phoenix Tank Questions <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>Team members answer judges' questions confidently and thoughtfully. They demonstrate an excellent understanding of their solution, justify their decisions, and respond effectively to challenging questions.</p></div><div><b>Proficient</b><em>7–8 points</em><p>Team members answer most questions accurately and demonstrate a good understanding of their solution. Some answers may lack depth or supporting reasoning.</p></div><div><b>Limited</b><em>4–6 points</em><p>Team members struggle with certain questions or provide vague answers. Their understanding of some aspects of the solution appears limited.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>Team members cannot adequately explain or defend their solution. Answers are largely unclear, unsupported, or unrelated to the questions.</p></div></div></div>
+  <div class="crit"><h3>6. Defense in the Showdown <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The team effectively defends its solution against criticism from other participants. They use strong reasoning, acknowledge valid weaknesses, and provide convincing counterarguments or improvements.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The team responds well to most criticisms and can explain the reasoning behind its decisions. Some counterarguments could be more developed.</p></div><div><b>Limited</b><em>4–6 points</em><p>The team struggles to counter certain criticisms. Responses may be defensive, incomplete, or lack sufficient reasoning.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The team is unable to meaningfully defend its solution. They struggle to address flaws or respond to opposing arguments.</p></div></div></div>
+  <div class="crit"><h3>7. Innovation &amp; Originality <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The solution demonstrates exceptional creativity and originality. It introduces a fresh approach or meaningfully improves upon existing solutions.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The solution includes creative elements or a unique approach, although some aspects resemble existing ideas.</p></div><div><b>Limited</b><em>4–6 points</em><p>The solution has limited originality and relies heavily on common approaches or existing ideas without significant improvement.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The solution demonstrates little creativity or originality. It largely duplicates existing approaches without meaningful differentiation.</p></div></div></div>
+  <div class="crit"><h3>8. User Impact &amp; Practical Value <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The solution addresses a meaningful problem and provides clear value to its intended audience. The team demonstrates a strong understanding of who benefits and how the solution could improve their lives.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The solution addresses a relevant problem and provides identifiable benefits to its intended users. The potential impact is reasonably clear.</p></div><div><b>Limited</b><em>4–6 points</em><p>The solution addresses a problem, but its practical value or potential impact is somewhat limited or unclear. The target audience is not well defined.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The solution has little identifiable practical value. The problem, target audience, or potential impact is unclear.</p></div></div></div>
+  <div class="crit"><h3>9. Presentation &amp; Communication <small>10 pts</small></h3><div class="levels"><div><b>Exemplary</b><em>9–10 points</em><p>The team presents its ideas in an exceptionally clear, organized, and engaging manner. All members communicate effectively and demonstrate strong preparation.</p></div><div><b>Proficient</b><em>7–8 points</em><p>The presentation is organized and understandable. Team members communicate their ideas well, with minor issues in clarity or preparation.</p></div><div><b>Limited</b><em>4–6 points</em><p>The presentation lacks some organization or clarity. Team members have difficulty communicating certain aspects of their solution.</p></div><div><b>Unsatisfactory</b><em>0–3 points</em><p>The presentation is disorganized or difficult to follow. The team struggles to communicate its ideas effectively.</p></div></div></div>
+</section>
+ 
+<section id="register" class="pad red">
+  <h2>Enter the<br>competition</h2>
+  <iframe class="gform" src="https://docs.google.com/forms/d/e/1FAIpQLSfN9LY5a40q8WMvNcLkkUFt2Eu99s_Oe5O2G7OV8Y0bnk-MqA/viewform?embedded=true" title="Pheonix Hack registration form" loading="lazy">Loading…</iframe>
+  <p>Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfN9LY5a40q8WMvNcLkkUFt2Eu99s_Oe5O2G7OV8Y0bnk-MqA/viewform" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+</section>
+</main>
+<footer class="dark"><img src="assets/ai-compete-logo.png" alt="AI Compete logo"><p>Pheonix Hack is run by AI Compete.<br>January 23, 2027</p><a class="link" href="#home">Back to top</a></footer>
+<script src="script.js"></script>
+<script src="polish.js"></script>
+<script src="phoenix.js"></script>
+</body></html>
