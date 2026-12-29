@@ -36,3 +36,4 @@ function spy(){
   $$("#tabs a").forEach(a => a.classList.toggle("on", !!current && a.hash === "#" + current.id));
 }
 addEventListener("scroll", spy, {passive:true}); spy();
+
